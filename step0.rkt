@@ -1,0 +1,7 @@
+(define (point x y)
+  (define (dispatch m)
+    (cond ((eq? m  'getx) x)
+          ((eq? m 'gety) y)
+          ((eq? m  'type) 'point)
+          ((eq? m 'info) ('point x y)))))
+  dispatch)
